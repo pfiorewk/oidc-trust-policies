@@ -1,0 +1,15 @@
+# octo-sts Trust Policy for Azure DevOps Pipeline
+# Repository: wk-iac-temp/tf_azurerm_static_web_app
+# Pipeline: WKEnterprise/octo-auth-test
+
+# OIDC Issuer - Azure DevOps Organization ID
+issuer: https://vstoken.dev.azure.com/5068e05c-dac8-4263-bb37-3be5c146b25b
+
+# Subject - Azure DevOps Pipeline Identity
+# Format: p://<organization>/<project>/<pipeline-name>
+subject: "p://wkrainier/WKEnterprise/octo-auth-test"
+
+# GitHub Permissions
+permissions:
+  contents: read
+  metadata: read
